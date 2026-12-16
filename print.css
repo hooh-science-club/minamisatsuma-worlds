@@ -1,0 +1,93 @@
+@page{
+  size:A4 portrait;margin:14mm 15mm 16mm;
+  @bottom-left{content:"MINAMISATSUMA    /    VIRTUAL TOUR        2026.12";font:600 8pt Arial;color:#426670;letter-spacing:.1em}
+  @bottom-right{content:counter(page) "   /   " counter(pages);font:600 9pt Arial;color:#005c60}
+}
+html,body{background:white;color:#173141;scroll-padding:0}
+body{font-size:9.5pt;line-height:1.65;letter-spacing:.02em}
+#header,.skip,.hero-controls,.panorama,.watch,.route,.ready .order.js,.thumbs,.zoom,.img-count,.guide-heading h2 span,.replay,.eyebrow,.references svg,footer .round,footer .brand,dialog,summary::after,figcaption .shot-text{display:none!important}
+.wrap,.wide-wrap,.content,.hero-body,#journey,.destination,.destination:nth-of-type(even){width:100%;max-width:none;margin:0}
+.hero,.hero-body{display:block;color:var(--ink);padding:0;min-height:auto;background:white}
+.hero-copy{width:100%}
+.hero-label{font-size:9pt;color:var(--sea)}
+.hero-label span{display:none}
+.hero-label i{background:currentColor}
+h1{color:var(--ink);font-size:24pt;margin:2mm 0;letter-spacing:.04em;text-shadow:none}
+h1 br,.lead br{display:none}
+h1 span{color:inherit}
+.lead{text-shadow:none;font-weight:600;letter-spacing:.02em;font-size:11pt}
+#worlds{padding:4mm 0 0}
+.guide-heading{margin:0}
+.guide-heading h2{font-size:15pt}
+.intro{margin:1mm 0 4mm;font-size:9pt;line-height:1.55}
+.intro p+p{margin-top:0}
+.intro .caption{font-size:8.5pt}
+.destination,.destination:nth-of-type(even){grid-template-columns:44mm 1fr;gap:6mm;padding:3mm 0;break-inside:avoid}
+.destination figure,.destination:nth-of-type(odd) figure{grid-row:1;grid-column:1}
+.enlarge{border-radius:2mm}
+figcaption{margin-top:1mm;font-size:7.5pt}
+.kicker{display:inline-flex;vertical-align:baseline;gap:0;margin:0 2mm 0 0}
+.kicker [lang],.kicker .num::after{display:none}
+.kicker .num{font-size:13pt;font-weight:600}
+.story h3{display:inline;font-size:13pt}
+.story rt{font-size:6pt}
+.story .subtitle{display:inline;margin-left:2mm;font-size:8pt;letter-spacing:0}
+.story>p,.story p.idea{font-size:9.25pt;line-height:1.55}
+.story p.idea{padding:0;margin:1mm 0 0;border:none}
+.idea b,.measure b{font-size:8.5pt;display:inline;letter-spacing:0;margin-right:2mm}
+#ideas,#pilot,#sources{padding:0;break-before:page;background:white}
+.section-heading{margin-bottom:6mm}
+.section-heading h2{font-size:19pt;margin-bottom:3mm}
+.section-heading p:not(.eyebrow),.section-heading .caution,.studies p,.timeline p,.conditions p,.checkpoint p{font-size:10pt!important;line-height:1.7}
+.studies{display:block}
+.studies article{display:block;padding-top:3mm;margin-top:3mm;break-inside:avoid}
+.studies h3,.studies h4{display:inline;font-size:13pt;margin:0 4mm 0 0}
+.studies h3 .icon{display:none}
+.studies p:not(.measure),.studies .measure{margin:1.4mm 0;font-size:9.5pt!important;line-height:1.55}
+#ideas .section-heading{margin-bottom:3mm}
+#ideas .section-heading p{font-size:9.5pt!important;line-height:1.55}
+#ideas .caution{margin-top:1mm}
+#pilot .section-heading{margin-bottom:4mm}
+#pilot .timeline p,#pilot .conditions p,#pilot .checkpoint p{font-size:9.75pt!important;line-height:1.6}
+.studies .measure{padding-left:3mm}
+.timeline{display:block}
+.timeline li{padding:0;margin:3mm 0}
+.timeline li::before,.timeline li::after{display:none}
+.timeline h3,.checkpoint h3,h3.subhead{font-size:12pt;margin:1mm 0}
+.timeline h3{display:inline;margin-left:3mm}
+.checkpoint{margin:6mm 0;padding:2mm 4mm;background:none;border:1px solid #91acaf;color:inherit}
+.checkpoint h3{color:var(--sea)}
+.checkpoint p+p,.conditions p+p{margin-top:1mm}
+summary{font-size:11pt;padding:2mm 0}
+details p:last-child{padding-bottom:3mm}
+.references{display:block}
+.references li{padding:1.5mm 0;font-size:9pt;line-height:1.6}
+.references li::before{top:1.4mm;font-size:9pt}
+.references a{padding:0 0 0 8mm}
+.references span{display:inline;font-size:8.5pt;margin:0 3mm 0 0;color:var(--sea)}
+.credit{font-size:9pt;margin-top:6mm;line-height:1.65}
+footer,footer .wrap{background:none;color:var(--ink);min-height:0}
+footer p{font-size:9pt;color:var(--ink);margin-top:5mm}
+.download{display:none}
+.economy-jump{display:none}
+#economy{break-before:page;margin:0;padding:0;border:none}
+.economy-intro{display:block}
+#economy-heading{font:700 19pt/1.55 var(--serif);color:var(--ink);margin:0 0 3mm}
+#economy-heading .icon,#economy h4 br{display:none}
+#economy h4{font-size:13pt;margin:0 0 2mm}
+.economy-intro figure{margin:5mm auto 0;width:113mm}
+.economy-intro figcaption{display:block;text-align:center;margin-top:2mm;font-size:8pt}
+.paths,.economy-plan{column-gap:8mm;margin-top:6mm}
+.paths section{padding-top:3mm}
+.paths h5{font-size:11pt;margin:1mm 0 2mm}
+.path-label,.economy-plan b{font-size:8.5pt}
+.paths section>p:nth-of-type(2){margin-bottom:3mm}
+.path-link{font-size:9pt;padding:1mm;gap:2mm;border-radius:2mm}
+.path-link img,.path-link img[width="90"]{width:25mm;height:25mm;margin:0}
+.path-link small{font-size:8pt}
+.path-link .icon{display:none}
+.economy-note{font-size:8pt;margin-top:3mm}
+.economy-plan{font-size:9.5pt;line-height:1.65}
+.economy-plan p{padding-left:3mm}
+.references li{padding:1.35mm 0}
+.references li::before{top:1.25mm}
