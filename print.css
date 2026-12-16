@@ -16,13 +16,19 @@ h1{color:var(--ink);font-size:24pt;margin:2mm 0;letter-spacing:.04em;text-shadow
 h1 br,.lead br{display:none}
 h1 span{color:inherit}
 .lead{text-shadow:none;font-weight:600;letter-spacing:.02em;font-size:11pt}
-#worlds{padding:4mm 0 0}
+#cluster{padding:3mm 0 0;background:white;font-size:9pt;line-height:1.55}
+#cluster .content{display:block}
+#cluster figure{display:none}
+#cluster-title{font-size:14pt;margin:0 0 1mm}
+#cluster p:not(.eyebrow){display:inline;margin:0}
+.cluster-example{padding:0;border:none}
+#worlds{padding:3mm 0 0}
 .guide-heading{margin:0}
 .guide-heading h2{font-size:15pt}
-.intro{margin:1mm 0 4mm;font-size:9pt;line-height:1.55}
+.intro{margin:1mm 0 2mm;font-size:9pt;line-height:1.55}
 .intro p+p{margin-top:0}
 .intro .caption{font-size:8.5pt}
-.destination,.destination:nth-of-type(even){grid-template-columns:44mm 1fr;gap:6mm;padding:3mm 0;break-inside:avoid}
+.destination,.destination:nth-of-type(even){grid-template-columns:44mm 1fr;gap:6mm;padding:2mm 0;break-inside:avoid}
 .destination figure,.destination:nth-of-type(odd) figure{grid-row:1;grid-column:1}
 .enlarge{border-radius:2mm}
 figcaption{margin-top:1mm;font-size:7.5pt}

@@ -71,6 +71,27 @@ h1 span{color:var(--sun)}
 .progress i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--progress,20%);background:var(--sun);transition:width .25s}
 .round{justify-content:center;aspect-ratio:1;flex:none;width:44px;border:1px solid #ffffffb3;border-radius:50%;color:white;transition:background .2s,color .2s}
 .round:hover{background:white;color:var(--ink)}
+/* About cluster */
+#cluster{background:#edf6f4;padding:clamp(44px,4.5vw,74px) 0}
+#cluster .content{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;column-gap:6%}
+#cluster-title{font-size:clamp(30px,2.7vw,42px);letter-spacing:.035em;margin-bottom:18px}
+#cluster .eyebrow{margin-bottom:9px}
+#cluster p+p{margin-top:14px}
+#cluster p span{white-space:nowrap}
+#cluster strong{color:var(--sea)}
+.cluster-example{padding-left:1em;border-left:3px solid var(--sun)}
+#cluster img{width:100%;border-radius:13px}
+#cluster figcaption{display:block;text-align:center}
+@media screen and (max-width:1100px){
+  #cluster .content{column-gap:4%;font-size:15px}
+}
+@media screen and (max-width:800px){
+  #cluster{padding:34px 0}
+  #cluster .content{grid-template-columns:1fr;row-gap:24px;max-width:600px}
+  #cluster-title{font-size:27px;margin-bottom:14px}
+  #cluster figure{max-width:460px;margin:auto}
+  #cluster figcaption{text-wrap:balance}
+}
 /* The five stops */
 #worlds{padding:46px 0 100px}
 .guide-heading{justify-content:space-between;margin-bottom:24px}
@@ -203,6 +224,10 @@ dialog video,dialog img{background:#021623;width:100%;aspect-ratio:16/9;max-heig
   figcaption{display:block}
   .shot-text{margin-top:4px;text-align:left;display:block}
   .studies{column-gap:5%}
+}
+@media screen and (min-width:901px) and (max-width:980px){
+  #nav{gap:14px;letter-spacing:.035em}
+  .print-btn{padding-inline:12px;gap:6px}
 }
 @media(max-width:900px){
   :root{--header:66px}

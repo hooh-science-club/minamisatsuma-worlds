@@ -33,11 +33,12 @@
   <symbol id="pencil" viewBox="0 0 32 32"><path d="m4 28 2-8L22 4q2-2 5 1t1 5L12 26l-8 2Zm14-20 6 6M6 20l6 6"/></symbol>
   <symbol id="market" viewBox="0 0 32 32"><path d="M5 15v12h22V15M3 11l3-7h20l3 7M3 11h26M3 11v1a3.25 3.25 0 0 0 6.5 0v-1 1a3.25 3.25 0 0 0 6.5 0v-1 1a3.25 3.25 0 0 0 6.5 0v-1 1a3.25 3.25 0 0 0 6.5 0v-1M13 27v-8h6v8"/></symbol>
 </svg>
-<a class="skip" href="#worlds">ワールド紹介へ進む</a>
+<a class="skip" href="#cluster">clusterの紹介へ進む</a>
 <header id="header">
   <div class="bar wrap">
     <a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg><span>バーチャル南さつま<small lang="en">MINAMISATSUMA VIRTUAL TOUR</small></span></a>
     <nav id="nav" aria-label="メイン">
+      <a href="#cluster">clusterとは？</a>
       <a href="#worlds">5つのワールド</a>
       <a href="#ideas">地域での活用</a>
       <a href="#pilot">実証プラン</a>
@@ -59,7 +60,7 @@
       </div>
     </div>
     <div class="hero-controls wrap">
-      <a class="scroll" href="#worlds"><svg class="icon down"><use href="#arrow"/></svg><span lang="en">SCROLL</span></a>
+      <a class="scroll" href="#cluster" aria-label="clusterとは？に進む"><svg class="icon down"><use href="#arrow"/></svg><span lang="en">SCROLL</span></a>
       <div class="picker js">
         <a id="hero-place" href="#school" aria-live="polite"><svg class="icon"><use href="#pin"/></svg><span>鳳凰高等学校</span></a>
         <div class="progress" aria-hidden="true"><b>01</b><i></i>05</div>
@@ -68,6 +69,22 @@
       </div>
     </div>
   </section>
+  <section id="cluster" aria-labelledby="cluster-title">
+    <div class="content">
+      <div>
+        <p class="eyebrow" lang="en">ABOUT CLUSTER</p>
+        <h2 id="cluster-title">clusterとは？</h2>
+        <p>cluster（クラスター）は、離れた場所にいる人と同じ仮想空間に集まれるサービスです。VRゴーグルがなくても、スマホやパソコンで参加<span>できます。<a class="note" href="#ref-cluster" aria-label="出典1">1</a></span></p>
+        <p>この空間を「<strong>ワールド</strong>」と呼びます。自分の分身「<strong>アバター</strong>」を動かして、一緒に歩いたり、同じ景色を見ながら話したりできます。</p>
+        <p class="cluster-example">たとえば、野間池漁港のワールドで見学会を開けば、県外の小学生も水槽で泳ぐタカエビを見ながら、地元の漁師さんに直接質問できます。</p>
+      </div>
+      <figure>
+        <img src="assets/cluster-guide.webp" width="1280" height="720" alt="野間池漁港の海と漁船を背に、笑顔で手を振るタカエビちゃん">
+        <figcaption>案内役のアバター「タカエビちゃん」</figcaption>
+      </figure>
+    </div>
+  </section>
+
   <section id="worlds" class="wide-wrap" aria-labelledby="world-title">
     <div class="guide-heading">
       <h2 id="world-title">5つのワールド<span lang="en">WORLD GUIDE</span></h2>
@@ -85,8 +102,7 @@
     </nav>
     <div class="intro">
       <p id="route-note">鳳凰高校の「旅の広場」を起点に、4つの門を左から順に紹介します。実際にはどの門からでも選べます。</p>
-      <p>cluster（クラスター）は、スマホやパソコンから同じ仮想空間に集まり、会話や体験を楽しめるサービスです。<a class="note" href="#ref-cluster" aria-label="出典1">1</a></p>
-      <p class="caption">制作記録では5作品とも非公開です。掲載した画像と映像は、制作したワールドをUnityで撮影したものです。</p>
+      <p class="caption">5つのワールドは非公開です。このサイトでは、Unityで撮影した画像と映像をアプリなしでご覧いただけます。</p>
     </div>
     <div id="journey">
       <article id="school" class="destination" data-id="school" aria-labelledby="school-name">
