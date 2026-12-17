@@ -18,17 +18,22 @@ h1 span{color:inherit}
 .lead{text-shadow:none;font-weight:600;letter-spacing:.02em;font-size:11pt}
 #cluster{padding:3mm 0 0;background:white;font-size:9pt;line-height:1.55}
 #cluster .content{display:block}
-#cluster figure{display:none}
+#cluster figure,#howto,.cluster-heading a{display:none}
+.cluster-heading{display:block;margin:0}
+.print-help{display:block;margin-top:1mm;line-height:1.45}
+.print-help b{color:var(--sea)}
+.print-help .app-link{text-underline-offset:1.5px}
 #cluster-title{font-size:14pt;margin:0 0 1mm}
 #cluster p:not(.eyebrow){display:inline;margin:0}
 .cluster-example{padding:0;border:none}
+.print-only{display:inline}
 #worlds{padding:3mm 0 0}
 .guide-heading{margin:0}
 .guide-heading h2{font-size:15pt}
 .intro{margin:1mm 0 2mm;font-size:9pt;line-height:1.55}
 .intro p+p{margin-top:0}
 .intro .caption{font-size:8.5pt}
-.destination,.destination:nth-of-type(even){grid-template-columns:44mm 1fr;gap:6mm;padding:2mm 0;break-inside:avoid}
+.destination,.destination:nth-of-type(even){grid-template-columns:41mm 1fr;gap:5mm;padding:1.8mm 0;break-inside:avoid}
 .destination figure,.destination:nth-of-type(odd) figure{grid-row:1;grid-column:1}
 .enlarge{border-radius:2mm}
 figcaption{margin-top:1mm;font-size:7.5pt}
@@ -95,5 +100,5 @@ footer p{font-size:9pt;color:var(--ink);margin-top:5mm}
 .economy-note{font-size:8pt;margin-top:3mm}
 .economy-plan{font-size:9.5pt;line-height:1.65}
 .economy-plan p{padding-left:3mm}
-.references li{padding:1.35mm 0}
-.references li::before{top:1.25mm}
+.references li{padding:.95mm 0}
+.references li::before{top:.85mm}

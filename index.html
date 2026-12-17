@@ -73,7 +73,10 @@
     <div class="content">
       <div>
         <p class="eyebrow" lang="en">ABOUT CLUSTER</p>
-        <h2 id="cluster-title">clusterとは？</h2>
+        <div class="cluster-heading">
+          <h2 id="cluster-title">clusterとは？</h2>
+          <a href="#howto">料金と使い方<svg class="icon down" aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
         <p>cluster（クラスター）は、離れた場所にいる人と同じ仮想空間に集まれるサービスです。VRゴーグルがなくても、スマホやパソコンで参加<span>できます。<a class="note" href="#ref-cluster" aria-label="出典1">1</a></span></p>
         <p>この空間を「<strong>ワールド</strong>」と呼びます。自分の分身「<strong>アバター</strong>」を動かして、一緒に歩いたり、同じ景色を見ながら話したりできます。</p>
         <p class="cluster-example">たとえば、野間池漁港のワールドで見学会を開けば、県外の小学生も水槽で泳ぐタカエビを見ながら、地元の漁師さんに直接質問できます。</p>
@@ -82,6 +85,30 @@
         <img src="assets/cluster-guide.webp" width="1280" height="720" alt="野間池漁港の海と漁船を背に、笑顔で手を振るタカエビちゃん">
         <figcaption>案内役のアバター「タカエビちゃん」</figcaption>
       </figure>
+      <div id="howto" role="group" aria-label="clusterの料金と使い方">
+        <section aria-labelledby="cost-title">
+          <h3 id="cost-title">無料で使えますか？</h3>
+          <p><strong>個人での見学は基本無料です。</strong>アプリのダウンロードやアカウント登録に費用はかかりません。一部のワールドやイベント、アイテムは<span>有料です。<a class="note" href="#ref-fees" aria-label="出典20">20</a></span> 通信料は別途かかります。</p>
+          <p>市が主催する場合は、運営会社への事前相談が必要です。学校の授業や部活動では、条件を満たせば無償で利用<span>できます。<a class="note" href="#ref-org" aria-label="出典12">12</a><a class="note" href="#ref-school" aria-label="出典13">13</a></span></p>
+          <p>18歳未満の利用には親権者の同意が<span>必要です。<a class="note" href="#ref-age" aria-label="出典14">14</a></span></p>
+        </section>
+        <section aria-labelledby="start-title">
+          <h3 id="start-title">どうやって使いますか？</h3>
+          <ol>
+            <li><b>アプリを入れる</b><a class="app-link" href="https://cluster.mu/downloads" target="_blank" rel="noopener noreferrer">cluster公式ダウンロードページ<svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>から、スマホやパソコンに合ったアプリをインストールします。</li>
+            <li><b>初期設定をする</b>スマホは「新しくはじめる」を選ぶと、外部アカウントと連携せずに試せます。パソコンはGoogleやAppleなどのアカウントで<span>ログインします。<a class="note" href="#ref-account" aria-label="出典21">21</a></span></li>
+            <li><b>ワールドを歩いてみる</b>公開中のワールドを選び、「遊びに行く」を押します。スマホは画面左下のスティック、パソコンは W・A・S・D キーで<span>移動します。<a class="note" href="#ref-move" aria-label="出典22">22</a></span></li>
+          </ol>
+        </section>
+        <div class="tour-access">
+          <p><strong>南さつまの5作品は現在非公開です。</strong>このサイトでは、アプリや登録なしで画像と紹介映像をご覧いただけます。</p>
+          <a class="watch" href="assets/tour.mp4"><svg class="icon" aria-hidden="true"><use href="#play"/></svg>紹介映像を見る<span>1:00</span></a>
+        </div>
+      </div>
+      <div class="print-help">
+        <b>料金</b>　個人の利用は基本無料です。一部のワールドやイベントは有料です。<a class="note" href="#ref-fees" aria-label="出典20">20</a> 市・学校の利用条件は4ページへ。<br>
+        <b>使い方</b>　<a class="app-link" href="https://cluster.mu/downloads">公式アプリ</a>を入れて初期設定を済ませ、公開ワールドで「遊びに行く」を選びます。スマホは左下のスティック、パソコンは W・A・S・D キーで移動します。<a class="note" href="#ref-account" aria-label="出典21">21</a><a class="note" href="#ref-move" aria-label="出典22">22</a>
+      </div>
     </div>
   </section>
 
@@ -102,7 +129,7 @@
     </nav>
     <div class="intro">
       <p id="route-note">鳳凰高校の「旅の広場」を起点に、4つの門を左から順に紹介します。実際にはどの門からでも選べます。</p>
-      <p class="caption">5つのワールドは非公開です。このサイトでは、Unityで撮影した画像と映像をアプリなしでご覧いただけます。</p>
+      <p class="caption"><span class="print-only">5作品とも非公開です。</span>掲載した画像と映像は、制作したワールドをUnityで撮影したものです。</p>
     </div>
     <div id="journey">
       <article id="school" class="destination" data-id="school" aria-labelledby="school-name">
@@ -363,6 +390,9 @@
       <li id="ref-purpose"><a href="https://www.city.minamisatsuma.lg.jp/living/zeikin-nenkin/furusato/e028630.html" target="_blank" rel="noopener noreferrer"><span>南さつま市</span>寄附金の使い道｜ふるさとの環境・景観を守る<svg class="icon"><use href="#arrow"/></svg></a></li>
       <li id="ref-donation"><a href="https://www.city.minamisatsuma.lg.jp/living/zeikin-nenkin/furusato/e021340.html" target="_blank" rel="noopener noreferrer"><span>南さつま市</span>ふるさと納税のご案内<svg class="icon"><use href="#arrow"/></svg></a></li>
       <li id="ref-link"><a href="https://docs.cluster.mu/script/interfaces/PlayerScript.html#openUrl" target="_blank" rel="noopener noreferrer"><span>Cluster Creator Kit</span>指定したURLを開く有償機能「openUrl」<svg class="icon"><use href="#arrow"/></svg></a></li>
+      <li id="ref-fees"><a href="https://help.cluster.mu/hc/ja/articles/20264186157337" target="_blank" rel="noopener noreferrer"><span>cluster</span>利用規約｜有料ワールド・イベント・アイテムについて<svg class="icon"><use href="#arrow"/></svg></a></li>
+      <li id="ref-account"><a href="https://help.cluster.mu/hc/ja/articles/115000827112" target="_blank" rel="noopener noreferrer"><span>cluster</span>アカウント登録の方法とスマホでの始め方<svg class="icon"><use href="#arrow"/></svg></a></li>
+      <li id="ref-move"><a href="https://help.cluster.mu/hc/ja/articles/360029458451" target="_blank" rel="noopener noreferrer"><span>cluster</span>移動と視点方向の切り替え<svg class="icon"><use href="#arrow"/></svg></a></li>
     </ol>
     <div class="credit">
       <h3>画像・映像について</h3>
