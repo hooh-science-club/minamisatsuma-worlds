@@ -5,7 +5,7 @@
 }
 html,body{background:white;color:#173141;scroll-padding:0}
 body{font-size:9.5pt;line-height:1.65;letter-spacing:.02em}
-#header,.skip,.hero-controls,.panorama,.watch,.route,.ready .order.js,.thumbs,.zoom,.img-count,.guide-heading h2 span,.replay,.eyebrow,.references svg,footer .round,footer .brand,dialog,summary::after,figcaption .shot-text{display:none!important}
+#header,.skip,.hero-controls,.hero-links,.panorama,.watch,.route,.ready .order.js,.thumbs,.zoom,.img-count,.guide-heading h2 span,.replay,.eyebrow,.references svg,footer .round,footer .brand,dialog,summary::after,figcaption .shot-text{display:none!important}
 .wrap,.wide-wrap,.content,.hero-body,#journey,.destination,.destination:nth-of-type(even){width:100%;max-width:none;margin:0}
 .hero,.hero-body{display:block;color:var(--ink);padding:0;min-height:auto;background:white}
 .hero-copy{width:100%}
@@ -20,7 +20,7 @@ h1 span{color:inherit}
 #cluster .content{display:block}
 #cluster figure,#howto,.cluster-heading a{display:none}
 .cluster-heading{display:block;margin:0}
-.print-help{display:block;margin-top:1mm;line-height:1.45}
+.print-help{display:block;margin-top:1mm;line-height:1.40}
 .print-help b{color:var(--sea)}
 .print-help .app-link{text-underline-offset:1.5px}
 #cluster-title{font-size:14pt;margin:0 0 1mm}
@@ -30,21 +30,21 @@ h1 span{color:inherit}
 #worlds{padding:3mm 0 0}
 .guide-heading{margin:0}
 .guide-heading h2{font-size:15pt}
-.intro{margin:1mm 0 2mm;font-size:9pt;line-height:1.55}
+.intro{margin:.75mm 0 1.5mm;font-size:9pt;line-height:1.55}
 .intro p+p{margin-top:0}
 .intro .caption{font-size:8.5pt}
-.destination,.destination:nth-of-type(even){grid-template-columns:41mm 1fr;gap:5mm;padding:1.8mm 0;break-inside:avoid}
+.destination,.destination:nth-of-type(even){grid-template-columns:33mm 1fr;gap:4mm;padding:1mm 0;break-inside:avoid}
 .destination figure,.destination:nth-of-type(odd) figure{grid-row:1;grid-column:1}
 .enlarge{border-radius:2mm}
-figcaption{margin-top:1mm;font-size:7.5pt}
+figcaption{margin-top:.45mm;font-size:7.5pt;line-height:1.32}
 .kicker{display:inline-flex;vertical-align:baseline;gap:0;margin:0 2mm 0 0}
 .kicker [lang],.kicker .num::after{display:none}
-.kicker .num{font-size:13pt;font-weight:600}
-.story h3{display:inline;font-size:13pt}
+.kicker .num{font-size:12pt;font-weight:600}
+.story h3{display:inline;font-size:12pt;line-height:1.3}
 .story rt{font-size:6pt}
-.story .subtitle{display:inline;margin-left:2mm;font-size:8pt;letter-spacing:0}
-.story>p,.story p.idea{font-size:9.25pt;line-height:1.55}
-.story p.idea{padding:0;margin:1mm 0 0;border:none}
+.story .subtitle{display:inline;line-height:1.25;margin-left:2mm;font-size:8pt;letter-spacing:0}
+.story>p,.story p.idea{font-size:9pt;line-height:1.42}
+.story p.idea{padding:0;margin:.55mm 0 0;border:none}
 .idea b,.measure b{font-size:8.5pt;display:inline;letter-spacing:0;margin-right:2mm}
 #ideas,#pilot,#sources{padding:0;break-before:page;background:white}
 .section-heading{margin-bottom:6mm}
@@ -76,7 +76,8 @@ details p:last-child{padding-bottom:3mm}
 .references li::before{top:1.4mm;font-size:9pt}
 .references a{padding:0 0 0 8mm}
 .references span{display:inline;font-size:8.5pt;margin:0 3mm 0 0;color:var(--sea)}
-.credit{font-size:9pt;margin-top:6mm;line-height:1.65}
+.credit{font-size:8.8pt;margin-top:4mm;line-height:1.55}
+.credit p{margin-top:1.5mm}
 footer,footer .wrap{background:none;color:var(--ink);min-height:0}
 footer p{font-size:9pt;color:var(--ink);margin-top:5mm}
 .download{display:none}

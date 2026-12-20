@@ -59,6 +59,10 @@ h1 span{color:var(--sun)}
 .watch .icon{width:22px;height:22px}
 .watch span{font:600 14px/1.1 var(--roman);border-left:1px solid #2d414c56;padding-left:16px;margin-left:2px;letter-spacing:.055em}
 .watch:hover{background:#ffe192;transform:translateY(-2px)}
+.hero-links{display:flex;align-items:center;gap:12px 26px;flex-wrap:wrap;margin-top:28px}
+.hero-links .watch{margin:0}
+.new-world{display:inline-flex;align-items:center;gap:9px;font-size:15px;font-weight:600;letter-spacing:.055em;line-height:1.6;padding:8px 0;text-shadow:0 1px 6px #021e33;border-bottom:1px solid #ffffff9c}
+.new-world .icon,.new-world:hover{color:var(--sun)}
 .hero-controls{padding:0 0 30px;justify-content:space-between;min-height:70px}
 .scroll{font:600 11px/1 var(--roman);letter-spacing:.23em;gap:12px;align-self:flex-end;padding:10px 0}
 .scroll .icon{height:18px;width:18px;color:var(--sun)}
@@ -68,7 +72,7 @@ h1 span{color:var(--sun)}
 .progress{font:500 13px/1 var(--roman);gap:12px;color:#ebf1ef;letter-spacing:.08em;margin:0 12px 0 18px;font-variant-numeric:tabular-nums}
 .progress b{color:#fff;font-weight:700}
 .progress i{position:relative;width:86px;height:2px;background:#ffffff58}
-.progress i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--progress,20%);background:var(--sun);transition:width .25s}
+.progress i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--progress,16.6667%);background:var(--sun);transition:width .25s}
 .round{justify-content:center;aspect-ratio:1;flex:none;width:44px;border:1px solid #ffffffb3;border-radius:50%;color:white;transition:background .2s,color .2s}
 .round:hover{background:white;color:var(--ink)}
 /* About cluster */
@@ -116,7 +120,7 @@ h1 span{color:var(--sun)}
   .tour-access{flex-direction:column;align-items:flex-start;gap:14px;padding:19px}
   .tour-access .watch{padding-inline:16px;gap:8px}
 }
-/* The five stops */
+/* The six stops */
 #worlds{padding:46px 0 100px}
 .guide-heading{justify-content:space-between;margin-bottom:24px}
 .guide-heading h2{display:flex;align-items:center;gap:20px;font-size:clamp(24px,2.1vw,34px);letter-spacing:.065em}
@@ -129,7 +133,7 @@ h1 span{color:var(--sun)}
 .order button[aria-pressed=true]::after{content:"";height:2px;background:var(--sea);position:absolute;inset:auto 0 0}
 .order button:hover{color:var(--sea)}
 .order span{height:14px;width:1px;background:var(--line)}
-.route{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,1.4vw,24px)}
+.route{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(12px,1.4vw,24px)}
 .route a{display:flex;isolation:isolate;position:relative;align-items:flex-end;justify-content:space-between;aspect-ratio:1.49;background:var(--ink);color:white;padding:clamp(12px,1.1vw,20px);overflow:hidden;border-radius:12px}
 .route img,.route a::after{position:absolute;inset:0;width:100%;height:100%;z-index:-1;object-fit:cover;transition:transform .45s ease}
 .route a::after{content:"";background:linear-gradient(0deg,#061e31e0 0%,#061e317d 26%,transparent 60%),linear-gradient(135deg,#08273691,transparent 38%)}
@@ -239,8 +243,8 @@ dialog video,dialog img{background:#021623;width:100%;aspect-ratio:16/9;max-heig
   .wrap,.wide-wrap,.content{width:90%}
   #nav{font-size:13px;gap:21px}
   .hero-body{padding-left:1vw}
-  .route{gap:10px}
-  .route a{aspect-ratio:1.23;padding:11px}
+  .route{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+  .route a{aspect-ratio:1.88;padding:14px}
   .route .icon{width:16px;height:16px}
   .destination,.destination:nth-of-type(even){grid-template-columns:1.08fr 1fr;gap:4%}
   .destination:nth-of-type(even){grid-template-columns:1fr 1.08fr}
@@ -267,8 +271,8 @@ dialog video,dialog img{background:#021623;width:100%;aspect-ratio:16/9;max-heig
   .panorama::after{background:linear-gradient(0deg,#021e33a8,transparent 36%),linear-gradient(180deg,#041e349e,transparent 22%),linear-gradient(90deg,#092b42df,#05283b8a 53%,#09283d17)}
   .hero-body{padding-left:0}
   .route .icon{display:none}
-  .route strong{font-size:13px;letter-spacing:.01em}
-  .route a{padding:9px}
+  .route strong{font-size:15px;letter-spacing:.01em}
+  .route a{padding:12px}
   .destination,.destination:nth-of-type(even){grid-template-columns:1fr;gap:28px;margin:auto;max-width:675px;padding-block:52px}
   .destination:nth-of-type(odd) figure{grid-row:auto;grid-column:auto}
   .intro{margin-bottom:42px}
@@ -315,9 +319,10 @@ dialog video,dialog img{background:#021623;width:100%;aspect-ratio:16/9;max-heig
   .guide-heading h2{font-size:22px;letter-spacing:.035em}
   .guide-heading h2 span{display:none}
   .order{gap:10px;font-size:12px}
-  .route{grid-template-columns:repeat(6,1fr);gap:10px}
-  .route a{grid-column:span 2;aspect-ratio:1.12;padding:11px}
-  .route a:nth-child(-n+2){grid-column:span 3;aspect-ratio:1.6}
+  .route{gap:10px}
+  .route a{aspect-ratio:1.55;padding:11px}
+  .hero-links{margin-top:22px;gap:8px 20px}
+  .new-world{font-size:14px}
   .route strong{font-size:clamp(13px,3.2vw,17px)}
   .route .num{font-size:15px}
   .intro{margin:23px 0 30px;font-size:14px}
@@ -357,6 +362,10 @@ dialog video,dialog img{background:#021623;width:100%;aspect-ratio:16/9;max-heig
   .modal-top h2{font-size:16px}
   .modal-bottom a .icon{display:none}
 }
+@media screen and (max-width:560px){
+  .route{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-links{align-items:flex-start;flex-direction:column}
+}
 @media(max-width:460px){
   .panorama img{object-position:63% 50%}
   .panorama::after{background:linear-gradient(0deg,#011c31bc,transparent 38%),linear-gradient(180deg,#051f33a8,transparent 24%),linear-gradient(75deg,#062336e8,#092e469a 48%,#10324526 88%)}
@@ -366,16 +375,15 @@ dialog video,dialog img{background:#021623;width:100%;aspect-ratio:16/9;max-heig
   .order .icon{display:none}
   .route{gap:7px}
   .route a{padding:8px;border-radius:9px}
-  .route strong{font-size:12.5px}
-  .route a:nth-child(-n+2) strong{font-size:14px}
+  .route strong{font-size:14px}
   .hero-label{letter-spacing:.06em}
 }
 @media(max-width:370px){
   .lead{font-size:12.7px}
   .progress i{width:20px}
   .picker .round{width:36px}
-  .route strong{font-size:11px}
-  .route a:nth-child(-n+2) strong{font-size:13px}
+  .route strong{font-size:13px}
+  .watch{padding-inline:14px;gap:7px;letter-spacing:.02em}
   .guide-heading h2{font-size:18px}
   .order{font-size:11px;gap:5px}
 }

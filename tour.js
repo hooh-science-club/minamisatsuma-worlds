@@ -67,7 +67,7 @@
   }
   const route = one('.route'), journey = one('#journey');
   const original = all('a', route).map(a => a.dataset.id);
-  const orderings = {tour:original, north:['school','jomon','port','sand','bonotsu']};
+  const orderings = {tour:original, north:['school','jomon','port','sand','kaseda','bonotsu']};
   const note = one('#route-note'), initialNote = note.textContent;
   const scene = one('#scene'), place = one('#hero-place');
   let current = original[0], order = original;
@@ -101,7 +101,7 @@
         journey.append(article);
       });
       note.textContent = mode === 'tour' ? initialNote :
-        '校庭、遺跡、野間池の岸壁、市役所、双剣石を基準に、北から南へ並べました。紹介映像は旅の広場の順で再生します。';
+        '校庭、遺跡、野間池の岸壁、市役所、竹田神社、双剣石を基準に、北から南へ並べました。紹介映像には先行5作品が登場します。';
       updateHero(0);
     };
   });
